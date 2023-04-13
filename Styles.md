@@ -1,4 +1,4 @@
-### SCSS
+### Sass
 * styles.css
 * Main drawer and nav menu are completely custom CSS with CSS animations. SCSS files are located Client/styles and compile to Client\wwwroot\css\styles.css when modified. Use sass_workspace.code-workspace to open SASS project in VSCode, then turn on Sass Watch.
 
