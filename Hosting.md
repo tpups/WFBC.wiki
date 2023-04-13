@@ -1,4 +1,4 @@
-## Digital Ocean
+# Digital Ocean
 * Configured as DNS
 ### SSH
 * ssh keys for each user are located in ~/.ssh/authorized_keys
@@ -14,3 +14,9 @@
 
 * to get public key:
 > cat ~/.ssh/cert_name
+
+### Environment Variables
+* stored in josh user root /wfbc
+* stored in .env file
+   * hidden but opens with "sudo nano .env"
+* replaces variables in docker-compose.yml, then in turn appsettings.json in solution
