@@ -1,4 +1,5 @@
-On Windows Powershell works best
+Build Docker Images
+* On Windows Powershell works best
 > docker build --pull -t wfbc-page-api -f dockerfile.WebApi .
 
 > docker build --pull -t wfbc-page-webapp -f dockerfile.BlazorWebApp . 
