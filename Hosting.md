@@ -6,7 +6,7 @@
 * Location: C:\Users\Josh\\.ssh
 * Generate key pair: `ssh-keygen`
    * Hit enter to use default key location.
-   * Use passphrase stored in LastPass.
+   * Use passphrase stored in LastPass (optional).
    * Copy public key from id_rsa.pub.
 ### ubuntu Droplet
 * ssh keys for each user are located in ~/.ssh/authorized_keys
