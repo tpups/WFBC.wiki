@@ -29,11 +29,7 @@
 * replaces variables in docker-compose.yml, then in turn appsettings.json in solution
 
 ## Update Docker image on Droplet
-> docker stop wfbc_web_1
-
-> docker rm wfbc_web_1
-
-> docker pull tpups/wfbc-page-api:dev-latest
-
-in /wfbc -> 
-> docker-compose up -d
+* `docker stop wfbc_web_1`
+* `docker rm wfbc_web_1`
+* `docker pull tpups/wfbc-page-api:latest`
+* in /wfbc -> `docker-compose up -d`
