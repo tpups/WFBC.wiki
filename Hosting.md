@@ -11,6 +11,10 @@
 * ssh keys for each user are located in ~/.ssh/authorized_keys
 * Digital Ocean can add ssh keys when Droplet is created, but after creation they need to be added manually
 * `sudo nano ~/.ssh/authorized_keys`
+* If trying to use a password, `PasswordAuthentication` must be enabled in /etc/ssh/sshd_config
+   * `sudo nano /etc/ssh/sshd_config`
+   * `sudo service ssh restart`
+   * Password will be user pw stored in LastPass, not passphrase entered during ssh gen. 
 
 * To generate ssh keys on OSX:
 > ssh-keygen
