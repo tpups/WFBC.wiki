@@ -14,7 +14,7 @@
 * Security > API > Claims
    * These are the claims used by the API for authorization.
 
-## Certificates
+# Certificates
 ### Generate certificate for Okta
 * Can use certbot on Digital Ocean server via ssh.
 * Generate for "login.wfbc.page wfbc.page"
