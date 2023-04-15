@@ -1,8 +1,5 @@
 Build Docker Images
-* On Windows Powershell works best
-> docker build --pull -t wfbc-page-api -f dockerfile.WebApi .
-
-> docker build --pull -t wfbc-page-webapp -f dockerfile.BlazorWebApp . 
+* in folder with Dockerfile: `docker build -t tpups/wfbc-page-api .`
 
 Tagging with registry (Docker Hub) username is necessary to push to registry:
 > docker tag wfbc-page-webapp tpups/wfbc-page-webapp
