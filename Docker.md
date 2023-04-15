@@ -1,13 +1,13 @@
-Build Docker Images
-* in folder with Dockerfile: `docker build -t tpups/wfbc-page-api .`
-
-Tagging with registry (Docker Hub) username is necessary to push to registry:
-> docker tag wfbc-page-webapp tpups/wfbc-page-webapp
-
-> docker tag wfbc-page-api tpups/wfbc-page-api
+Docker Hub disabled automated builds for free accounts, so need to build Docker images locally, then push to Docker Hub:
+* in folder with Dockerfile: `docker build -t tpups/wfbc-page-api:latest .`
+* tag with `latest` for master branch and `dev-latest` for dev branch.
+* Easy to push to Hub from Docker Desktop.
+* TODO: look into hosting Docker build server on TrueNAS box.
 
 To run a Docker container named webapp:
-> docker run -p 5000:80 -e BLAZOR_ENVIRONMENT=Development --name webapp wfbc-page-webbapp     
+* `docker run -p 5000:80 -e BLAZOR_ENVIRONMENT=Development --name webapp wfbc-page-webbapp`
   
 To run a Docker container named webapi:
-> docker run --rm -it -p 5010:80 -e ASPNETCORE_ENVIRONMENT=Development --name webapi wfbc-page-api
+* `docker run --rm -it -p 5010:80 -e ASPNETCORE_ENVIRONMENT=Development --name webapi wfbc-page-api`
+
+Dockerfile needs updating when .NET version is updated.
