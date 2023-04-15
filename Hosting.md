@@ -33,7 +33,9 @@
 * replaces variables in docker-compose.yml, then in turn appsettings.json in solution
 
 ## Docker
-* View containers: `docker ps`
+* View images: `docker images`
+* `docker ps`: shows running containers
+   * `docker ps -a`: shows all containers
 ### Update Docker image on Droplet:
 * `docker stop wfbc_web_1`
 * `docker rm wfbc_web_1`
