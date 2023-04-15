@@ -29,7 +29,7 @@
 ## Environment Variables
 * stored in josh user root /wfbc
 * stored in .env file
-   * hidden but opens with "sudo nano .env"
+   * hidden but opens with `sudo nano .env`
 * replaces variables in docker-compose.yml, then in turn appsettings.json in solution
 
 ## Update Docker image on Droplet
