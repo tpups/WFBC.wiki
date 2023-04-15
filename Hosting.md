@@ -8,6 +8,14 @@
    * Hit enter to use default key location (C:\Users\Josh\\.ssh\id_rsa)
    * Use passphrase stored in LastPass (optional).
    * Copy public key from id_rsa.pub.
+### OSX Keys
+* To generate ssh keys on OSX:
+   * `ssh-keygen`
+   * enter `.ssh/cert_name` when prompted for cert name- stored in user root if not specify .ssh folder (zsh on Big Sur)
+* may need to add cert
+   * 'sh-add ~/.ssh/cert_name'
+* to get public key:
+   * 'cat ~/.ssh/cert_name'
 ### ubuntu Droplet
 * ssh keys for each user are located in ~/.ssh/authorized_keys
 * Digital Ocean can add ssh keys when Droplet is created, but after creation they need to be added manually
@@ -17,16 +25,6 @@
    * `sudo nano /etc/ssh/sshd_config`
    * `sudo service ssh restart`
    * Password will be user pw stored in LastPass, not passphrase entered during ssh gen. 
-
-* To generate ssh keys on OSX:
-> ssh-keygen
-
-   * enter .ssh/cert_name when prompted for cert name- stored in user root if not specify .ssh folder (zsh on Big Sur)
-* may need to add cert
-> sh-add ~/.ssh/cert_name
-
-* to get public key:
-> cat ~/.ssh/cert_name
 
 ## Environment Variables
 * stored in josh user root /wfbc
