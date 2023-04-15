@@ -36,7 +36,7 @@
 * View images: `docker images`
 * `docker ps`: shows running containers
    * `docker ps -a`: shows all containers
-### Update image:
+### Update image
 * `docker stop wfbc_web_1`
 * `docker rm wfbc_web_1`
 * `docker pull tpups/wfbc-page-api:latest`
