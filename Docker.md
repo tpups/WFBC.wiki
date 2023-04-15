@@ -2,6 +2,7 @@ Docker Hub disabled automated builds for free accounts, so need to build Docker 
 * in folder with Dockerfile: `docker build -t tpups/wfbc-page-api:latest .`
 * tag with `latest` for master branch and `dev-latest` for dev branch.
 * Easy to push to Hub from Docker Desktop.
+* Pull down latest image from server and restart container (see Hosting section).
 * TODO: look into hosting Docker build server on TrueNAS box.
 
 To run a Docker container named webapp:
