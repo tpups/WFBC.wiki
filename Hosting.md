@@ -1,9 +1,16 @@
 # Digital Ocean
 * Configured as DNS
-### SSH
+## SSH
+### Windows Keys
+* Location: C:\Users\Josh\.ssh
+* Generate key pair: `ssh-keygen`
+   * Hit enter to use default key location.
+   * Use passphrase stored in LastPass.
+   * Copy public key from id_rsa.pub.
+### ubuntu Droplet
 * ssh keys for each user are located in ~/.ssh/authorized_keys
 * Digital Ocean can add ssh keys when Droplet is created, but after creation they need to be added manually
-> sudo nano ~/.ssh/authorized_keys
+* `sudo nano ~/.ssh/authorized_keys`
 
 * To generate ssh keys on OSX:
 > ssh-keygen
@@ -15,13 +22,13 @@
 * to get public key:
 > cat ~/.ssh/cert_name
 
-### Environment Variables
+## Environment Variables
 * stored in josh user root /wfbc
 * stored in .env file
    * hidden but opens with "sudo nano .env"
 * replaces variables in docker-compose.yml, then in turn appsettings.json in solution
 
-### Update Docker image on Droplet
+## Update Docker image on Droplet
 > docker stop wfbc_web_1
 
 > docker rm wfbc_web_1
