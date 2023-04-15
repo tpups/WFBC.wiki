@@ -34,6 +34,7 @@
 
 ## Docker
 * View images: `docker images`
+   * `docker image prune`: clean up old images
 * `docker ps`: shows running containers
    * `docker ps -a`: shows all containers
 ### Update image
