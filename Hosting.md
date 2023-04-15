@@ -1,6 +1,7 @@
 # Digital Ocean
 * Configured as DNS
 ## SSH
+* `josh@64.227.100.84`
 ### Windows Keys
 * Location: C:\Users\Josh\.ssh
 * Generate key pair: `ssh-keygen`
