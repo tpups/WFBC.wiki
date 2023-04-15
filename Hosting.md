@@ -5,7 +5,7 @@
 ### Windows Keys
 * Location: C:\Users\Josh\\.ssh
 * Generate key pair: `ssh-keygen`
-   * Hit enter to use default key location.
+   * Hit enter to use default key location (C:\Users\Josh\\.ssh\id_rsa)
    * Use passphrase stored in LastPass (optional).
    * Copy public key from id_rsa.pub.
 ### ubuntu Droplet
