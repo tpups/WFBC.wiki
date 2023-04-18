@@ -1,6 +1,6 @@
 Welcome to the WFBC wiki!
 
-This project began development in October 2020 on .NET Core 3.2, was upgraded to .NET 5.0 in February 2021, and most recently to .NET 7.0 in April 2023. It is comprised of a Blazor Web Assembly client app and a REST API to assist in the management of a fantasy baseball league.
+This project began development in October 2020 on .NET Core 3.2 to assist managing a fantasy baseball league. It was upgraded to .NET 5.0 in February 2021, and most recently to .NET 7.0 in April 2023. It is comprised of a Blazor Web Assembly client app and a REST API.
 
 The client app is styled using Sass as a preprocessor for the layout and Tailwind as a postprocessor for pages and components.
 
