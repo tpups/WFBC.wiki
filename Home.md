@@ -1,1 +1,9 @@
 Welcome to the WFBC wiki!
+
+This project began development in October 2020 on .NET Core 3.2, was upgraded to .NET 5.0 in February 2021, and most recently .NET 7.0 in April 2023. It is comprised of a Blazor Web Assembly client app and REST API.
+
+Authentication is handled by Okta via PKCE for the client app and JWT for the API. Authorization uses .NET Policies based on Okta group membership.
+
+The API serves data from a Mongo database hosted on MondoDB Atlas.
+
+The project is containerized in Docker. It is hosted on Digital Ocean on an ubuntu droplet.
