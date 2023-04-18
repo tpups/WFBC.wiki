@@ -4,7 +4,7 @@ This project began development in October 2020 on .NET Core 3.2, was upgraded to
 
 The client app is styled using Sass as a preprocessor for the layout and Tailwind as a postprocessor for pages and components.
 
-Authentication is handled by Okta via PKCE for the client app and JWT for the API. Authorization uses .NET Policies based on Okta group membership.
+Authentication is handled by Okta via PKCE for the client app and JWT for the API. Authorization implements .NET Policies based on Okta group membership.
 
 The API serves data from a Mongo database hosted on MondoDB Atlas.
 
