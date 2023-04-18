@@ -6,4 +6,4 @@ Authentication is handled by Okta via PKCE for the client app and JWT for the AP
 
 The API serves data from a Mongo database hosted on MondoDB Atlas.
 
-The project is containerized in Docker. It is hosted on Digital Ocean on an ubuntu droplet.
+The project is containerized in Docker. It is hosted by Digital Ocean on an ubuntu droplet.
