@@ -1,4 +1,10 @@
-Project implements PKCE-enhanced Authorization Code flow.
+# Okta
+* Project implements PKCE-enhanced authorization code flow with Okta as SSO identity provider.
+* Okta group membership defines what endpoints a user is authorized to access.
+* Claims returned from Okta default authorization server are used for server-side policies.
+   * Security > API > Claims
+   * Configured to return `Managers: Managers` and `Commish: Commish` based on Okta group membership.
+   * These are the claims used by the API for authorization.
 
 # .NET
 * Client app constructs two HttpClient instances in Program.cs:
@@ -11,13 +17,6 @@ Project implements PKCE-enhanced Authorization Code flow.
    * `[Authorize(Policy = Policies.IsManager)]` will only allow members of Okta Managers group.
 * Okta groups are mapped to separate claims through GroupsClaimsPricipalFactory then used for client-side policies.
    * `groups: ["Everyone","Managers","Commish"]` becomes `Managers: Managers` and `Commish: Commish`.
-* Claims returned from Okta default authorization server are used for server-side policies.
-   * Configured to return `Managers: Managers` and `Commish: Commish` based on Okta group membership.
-
-# Okta
-* Okta group membership defines what endpoints a user is authorized to access
-* Security > API > Claims
-   * These are the claims used by the API for authorization.
 
 # Certificates
 ### Generate certificate for Okta
