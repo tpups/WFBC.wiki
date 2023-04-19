@@ -11,12 +11,13 @@
    * PublicClient for requests that do not require authentication/authorization.
    * AuthenticatedClient for authenticated requests. This client supplies access tokens when making requests to the API.
 * Shared/Models/Policies.cs defines policies for client and server.
+* Okta groups are mapped to separate claims through GroupsClaimsPricipalFactory then used for client-side policies and authorization.
+   * `groups: ["Everyone","Managers","Commish"]` becomes `Managers: Managers` and `Commish: Commish`.
 * Authentication is implemented on server side with [Authorize] tags on controller endpoints.
    * `[Authorize]` will allow any authenticated user.
    * `[Authorize(Policy = Policies.IsCommish)]` will only allow members of Okta Commish group.
    * `[Authorize(Policy = Policies.IsManager)]` will only allow members of Okta Managers group.
-* Okta groups are mapped to separate claims through GroupsClaimsPricipalFactory then used for client-side policies.
-   * `groups: ["Everyone","Managers","Commish"]` becomes `Managers: Managers` and `Commish: Commish`.
+
 
 # Certificates
 ### Generate certificate for Okta
