@@ -12,7 +12,7 @@ Project implements PKCE-enhanced Authorization Code flow.
 * Okta groups are mapped to separate claims through GroupsClaimsPricipalFactory then used for client-side policies.
    * `groups: ["Everyone","Managers","Commish"]` becomes `Managers: Managers` and `Commish: Commish`.
 * Claims returned from Okta default authorization server are used for server-side policies.
-   * Configured to return `Managers: Managers` and `Commish: Commish`.
+   * Configured to return `Managers: Managers` and `Commish: Commish` based on Okta group membership.
 
 # Okta
 * Okta group membership defines what endpoints a user is authorized to access
