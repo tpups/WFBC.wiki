@@ -1,6 +1,6 @@
 # Okta
 * Project implements PKCE-enhanced authorization code flow with Okta as SSO identity provider.
-* Okta group membership defines what endpoints a user is authorized to access.
+* Okta group membership defines which endpoints a user is authorized to access.
 * Claims returned from Okta default authorization server are used for server-side policies.
    * Security > API > Claims
    * Configured to return `Managers: Managers` and `Commish: Commish` based on Okta group membership.
