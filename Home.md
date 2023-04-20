@@ -8,4 +8,4 @@ Authentication is handled by Okta and the project uses PKCE-enhanced authorizati
 
 The API serves data from a Mongo database hosted on MondoDB Atlas.
 
-WFBC is containerized in Docker. It is hosted by Digital Ocean on an ubuntu droplet.
+WFBC is containerized in Docker. It is hosted on Digital Ocean in an ubuntu droplet.
