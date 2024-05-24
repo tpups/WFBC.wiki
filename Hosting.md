@@ -41,4 +41,4 @@
 * `docker stop wfbc_web_1`
 * `docker rm wfbc_web_1`
 * `docker pull tpups/wfbc-page-api:latest`
-* in /wfbc -> `docker-compose up -d`
+* in /wfbc -> `docker compose up -d`
