@@ -1,5 +1,6 @@
 Docker Hub disabled automated builds for free accounts, so need to build Docker images locally, then push to Docker Hub:
 * in folder with Dockerfile: `docker build -t tpups/wfbc-page-api:latest .`
+* Apple silicon: `docker buildx build --platform linux/amd64 -t tpups/wfbc-page-api:latest .`
 * tag with `latest` for master branch and `dev-latest` for dev branch.
 * Easy to push to Hub from Docker Desktop.
 * Pull down latest image from server and restart container (see Hosting section).
