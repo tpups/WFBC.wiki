@@ -4,7 +4,7 @@ This project began development in October 2020 on .NET Core 3.2 to assist managi
 
 The client app is styled using Sass as a preprocessor for the layout and Tailwind as a postprocessor for pages and components.
 
-Authentication is handled by Okta via PKCE-enhanced authorization code flow. Authorization implements .NET Policies based on Okta group membership.
+Authentication is handled by Zitadel via PKCE-enhanced authorization code flow. Authorization implements .NET Policies based on Zitadel roles.
 
 The API serves data from a Mongo database hosted on MondoDB Atlas.
 
