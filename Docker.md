@@ -1,7 +1,7 @@
 `docker build -t ghcr.io/tpups/wfbc-page-api:latest .`
 `docker push ghcr.io/tpups/wfbc-page-api:latest`
 
-OLD:
+### OLD:
 Docker Hub disabled automated builds for free accounts, so need to build Docker images locally, then push to Docker Hub:
 * in folder with Dockerfile: `docker build -t tpups/wfbc-page-api:latest .`
 * Apple silicon: `docker buildx build --platform linux/amd64 -t tpups/wfbc-page-api:latest .`
