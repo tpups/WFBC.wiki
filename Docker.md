@@ -1,4 +1,5 @@
 `docker build -t ghcr.io/tpups/wfbc-page-api:latest .`
+
 `docker push ghcr.io/tpups/wfbc-page-api:latest`
 
 ### OLD:
