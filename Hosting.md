@@ -42,7 +42,4 @@
 * `docker ps`: shows running containers
    * `docker ps -a`: shows all containers
 ### Update image
-* `docker stop wfbc_web_1`
-* `docker rm wfbc_web_1`
-* `docker pull tpups/wfbc-page-api:latest`
-* in /wfbc -> `docker compose up -d`
+* in /home/josh/wfbc -> `docker compose pull`  `docker compose up -d`
