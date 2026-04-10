@@ -8,5 +8,6 @@
 * app.css
 * Project is configured with Tailwind monitoring WFBC.Client\Shared and WFBC.Client\Pages. 
 * Config file located: Client\styles\tailwind\tailwind.config.js.
+* To build: `npx tailwindcss -i input.css -o ../../wwwroot/css/app.css` from tailwind folder
 * To watch and build: `npx tailwindcss -i input.css -o ../../wwwroot/css/app.css --watch`
 * Add minify flag for production: `--minify`
