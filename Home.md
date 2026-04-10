@@ -6,6 +6,6 @@ The client app is styled using Sass as a preprocessor for the layout and Tailwin
 
 Authentication is handled by Zitadel via PKCE-enhanced authorization code flow. Authorization implements .NET Policies based on Zitadel roles.
 
-The API serves data from a Mongo database hosted on MondoDB Atlas.
-
 WFBC is containerized in Docker. It is hosted on Digital Ocean in an ubuntu droplet.
+
+The API serves data from a Mongo database hosted on the droplet.
