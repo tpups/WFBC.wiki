@@ -43,3 +43,5 @@
    * `docker ps -a`: shows all containers
 ### Update image
 * in /home/josh/wfbc -> `docker compose pull`  `docker compose up -d`
+
+## Caddy
